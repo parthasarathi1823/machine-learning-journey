@@ -1,0 +1,5 @@
+# virtual Environment
+.mlenv
+
+# jupyter notebook checkpoints
+.ipynb_checkpoints/
